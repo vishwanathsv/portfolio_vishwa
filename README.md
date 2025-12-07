@@ -57,3 +57,7 @@ Angular CLI does not come with an end-to-end testing framework by default. You c
 ## Additional Resources
 
 For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+
+# portfolio_vishwa
+
+A modern, responsive personal portfolio built with Angular. Showcases my skills, projects, and experience as a Front-End Developer. Includes smooth scrolling navigation, styled hero and about sections, and a clean design optimized for both desktop and mobile. Assets and components are organized for easy updates and scalability.
